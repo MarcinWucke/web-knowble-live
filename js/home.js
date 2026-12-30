@@ -1,4 +1,4 @@
-/* GSAP 3 (licencja GreenSock: darmowa, z wtyczkami) + skrypt strony z prototypes/style-text-h.html */
+/* GSAP 3 (licencja GreenSock: darmowa, z wtyczkami) + skrypt strony z strona-glowna/index.html */
 /*!
  * GSAP 3.15.1
  * https://gsap.com
